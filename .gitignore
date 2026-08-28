@@ -1,0 +1,8 @@
+# Local configuration and integrity files
+*.env
+*.sha256.txt
+
+# .NET build output and debug symbols
+bin/
+obj/
+*.pdb
