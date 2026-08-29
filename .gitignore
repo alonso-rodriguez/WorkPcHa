@@ -6,3 +6,6 @@
 bin/
 obj/
 *.pdb
+
+# Generated macOS application bundle
+mac/build/

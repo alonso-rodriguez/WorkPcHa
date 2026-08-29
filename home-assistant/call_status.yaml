@@ -1,0 +1,10 @@
+- binary_sensor:
+    - name: Call Status
+      unique_id: call_status
+      icon: mdi:phone-in-talk
+      state: >
+        {{ is_state('sensor.work_pc_call_status', 'on_call')
+           or is_state('sensor.mac_call_status', 'on_call') }}
+      attributes:
+        windows_in_call: "{{ is_state('sensor.work_pc_call_status', 'on_call') }}"
+        mac_in_call: "{{ is_state('sensor.mac_call_status', 'on_call') }}"

@@ -1,0 +1,40 @@
+alias: Call Status Hall Light
+description: Turns the hall light on only while a call is active.
+mode: restart
+
+triggers:
+  - trigger: state
+    entity_id:
+      - binary_sensor.call_status
+    to: "on"
+    id: call_started
+
+  - trigger: state
+    entity_id:
+      - binary_sensor.call_status
+    to: "off"
+    id: call_ended
+
+conditions: []
+
+actions:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: call_started
+        sequence:
+          - action: light.turn_on
+            target:
+              entity_id: light.lr_hall_light
+            data:
+              brightness_pct: 50
+              rgbw_color: [255, 39, 0, 125]
+
+      - conditions:
+          - condition: trigger
+            id: call_ended
+        sequence:
+          - action: light.turn_off
+            target:
+              entity_id: light.lr_hall_light
+            data: {}

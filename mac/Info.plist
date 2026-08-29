@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleDisplayName</key>
+  <string>Mac Call HA Agent</string>
+  <key>CFBundleExecutable</key>
+  <string>MacCallHaAgent</string>
+  <key>CFBundleIdentifier</key>
+  <string>com.techaldia.mac-call-ha-agent</string>
+  <key>CFBundleName</key>
+  <string>MacCallHaAgent</string>
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+  <key>CFBundleShortVersionString</key>
+  <string>1.0.0</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>LSUIElement</key>
+  <true/>
+  <key>LSMinimumSystemVersion</key>
+  <string>13.0</string>
+  <key>NSLocationWhenInUseUsageDescription</key>
+  <string>Mac Call HA Agent needs the Wi-Fi network name to send call status only from the authorized network.</string>
+</dict>
+</plist>
